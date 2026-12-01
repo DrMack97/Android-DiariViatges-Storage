@@ -10,7 +10,7 @@ Aplicació Android **"Diari de Viatges / Crònica de Ruta"** feta amb **Jetpack 
 
 | Selector de data (DatePicker) | Postal / Crònica (PostalScreen) |
 |---|---|
-| ![datepicker](docs/screenshots/r3_datepicker.png) | _Pendent d'afegir: `docs/screenshots/postal.png`_ |
+| ![datepicker](docs/screenshots/r3_datepicker.png) | ![postal](docs/screenshots/postal.png) |
 
 ## Arquitectura MVVM
 
