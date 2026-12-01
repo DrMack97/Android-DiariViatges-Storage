@@ -37,6 +37,8 @@ ui/navigation/ AppNavigation            (NavHost amb Navigation Compose)
 | Visibilitat | Només la nostra app | L'usuari i altres apps (gestor de fitxers, correu...) |
 | **Si es desinstal·la l'app** | **S'esborra** amb l'app | **Es conserva**: el fitxer ja no pertany a l'app |
 
+Nota: al manifest hi ha `allowBackup="false"`, així l'històric intern no es restaura des de la còpia de seguretat de Google en reinstal·lar l'app: en desinstal·lar, les dades internes es perden de debò.
+
 En resum: `filesDir` serveix per a les dades de funcionament de l'app (el diari), i el SAF per a lliurar a l'usuari una còpia que li pertany.
 
 ## Conceptes apresos
