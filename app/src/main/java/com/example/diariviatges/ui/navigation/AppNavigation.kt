@@ -9,6 +9,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
 import com.example.diariviatges.model.RouteEntry
+import com.example.diariviatges.ui.screens.ExportActions
 import com.example.diariviatges.ui.screens.FormScreen
 import com.example.diariviatges.ui.screens.HistoryScreen
 import com.example.diariviatges.ui.screens.PostalScreen
@@ -70,7 +71,9 @@ fun AppNavigation(vm: TravelDiaryViewModel = viewModel(factory = TravelDiaryView
             val route = Json.decodeFromString<RouteEntry>(args.routeJson)
             PostalScreen(
                 route = route,
-                onBack = { navController.popBackStack() }
+                onBack = { navController.popBackStack() },
+                // Botons d'exportació (SAF) i compartir sota la targeta
+                actions = { ExportActions(route) }
             )
         }
 
